@@ -60,7 +60,7 @@ Sign in with one of these public demo accounts:
 | Support staff        | `support.agent` | `ReviewerPass-3001` |
 
 Start with Jordan's account and follow this short walkthrough:
-
+    
 | Try this                                          | What to check                                                                                                               |
 | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | “What's my data plan and last month's bill?”      | The answer identifies Jordan's plan and the available bill period. Use **View sources & execution** to inspect the records. |
